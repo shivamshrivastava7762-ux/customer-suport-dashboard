@@ -1,16 +1,44 @@
-# React + Vite
+# AI Customer Support Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Modern customer support dashboard built using React.js with live chat interface, analytics overview, AI reply management, and responsive admin UI.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Customer Support Dashboard
+- Live Chat Interface
+- AI Reply Suggestions
+- Ticket Management
+- Customer Activity Tracking
+- Analytics Cards
+- Responsive Modern UI
+- SaaS Style Layout
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript
+- CSS3
+- Vite
 
-## Expanding the ESLint configuration
+## Modules
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Dashboard
+Overview of support activity and analytics.
+
+### Live Chat
+Real-time customer communication interface.
+
+### Tickets
+Customer support ticket management section.
+
+### Analytics
+Customer support performance analytics.
+
+### AI Replies
+AI-generated response suggestion system.
+
+## Installation
+
+```bash
+npm install
+npm run dev
